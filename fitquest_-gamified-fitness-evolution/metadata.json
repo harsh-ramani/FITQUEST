@@ -1,0 +1,7 @@
+{
+  "name": "FitQuest: Gamified Fitness Evolution",
+  "description": "A comprehensive fitness application that gamifies your health journey with quests, leveling systems, social leaderboards, and AI-powered nutrition and workout advice based on the Mind Mapping Canvas.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
